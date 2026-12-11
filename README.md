@@ -7,7 +7,7 @@ Explore document similarity using transparent TF-IDF vectors and a nearest-neigh
 ## What it does
 
 - Transparent TF-IDF vectors
-- Cosine nearest-neighbor graph
+- Cosine nearest-neighbor graph with a similarity threshold and document focus
 - Document and vector export
 
 ## Requirements
@@ -30,7 +30,7 @@ See [docs/usage.md](docs/usage.md) for a walkthrough and [docs/architecture.md](
 
 ## Boundaries
 
-Lexical baseline rather than pretrained semantic embeddings. Graph positions use a circular layout, not learned dimensionality reduction.
+Lexical baseline rather than pretrained semantic embeddings. Graph positions use a circular layout. The line thickness reflects cosine similarity. Adjust the minimum similarity and rebuild, or highlight one document to inspect its positive matches. Unicode letters and numbers are supported. The export contains the term vocabulary and vector values for each document.
 
 ## Privacy
 
